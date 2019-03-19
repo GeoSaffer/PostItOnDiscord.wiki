@@ -1,4 +1,4 @@
-##Setup
+## Setup
 
 1. [Download](https://github.com/GeoSaffer/PostItOnDiscord/releases) it from here.
 
