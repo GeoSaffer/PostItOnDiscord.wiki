@@ -11,3 +11,4 @@ This is the webhook you need to get from your Discord channel. Click [Here](http
 The image below is an example with 3 discord channels.
 
 ![settings.json example](https://github.com/GeoSaffer/PostItOnDiscord/blob/master/Screenshots/settings_json_example.png)
+PS: the webhooks in this image is fake, so please......calm down.
