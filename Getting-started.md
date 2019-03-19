@@ -8,7 +8,7 @@
 
 4. Add the name of the discord channel and the webhook link for each channel that you are going to post to and then save your changes.
 
-5.Run Post-it.exe
+5. Run Post-it.exe
 
 
 ## Posting
@@ -19,6 +19,6 @@
 
 3. Type something in the **Message Body** text field.
 
-4. select a colour.
+4. Select a colour.
 
 5. Click **Send Message**
