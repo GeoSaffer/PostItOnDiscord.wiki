@@ -2,7 +2,7 @@
 This is whatever you want to call it, does not matter at all.
 
 ## Webhook
-This is the webhook you need to get from your Discord channel. Click [Here](https://github.com/GeoSaffer/PostItOnDiscord/wiki/How-To.........................................------------Get-a-webhook-from-my-Discord-Channel.) to see how to get one.
+This is the webhook you need to get from your Discord channel. Click [Here](https://github.com/GeoSaffer/PostItOnDiscord/wiki/How-to-get-a-webhook-from-your-Discord-Channel.) to see how to get one.
 
 
 
