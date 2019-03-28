@@ -1,12 +1,12 @@
 ## Setup
 
-1. [Download](https://github.com/GeoSaffer/PostItOnDiscord/releases) it from here.
+1. [Download](https://github.com/GeoSaffer/PostItOnDiscord/releases) the latest version from [here](https://github.com/GeoSaffer/PostItOnDiscord/releases).
 
 2. Extract the files to the location of your choice.
 
 3. Open the settings file from notepad or a text editor of your choice.
 
-4. Add the name of the discord channel and the webhook link for each channel that you are going to post to and then save your changes.
+4. Add the name of the discord server and add the BotToken, then save your changes.
 
 5. Run Post-it.exe
 
@@ -21,4 +21,6 @@
 
 4. Select a colour.
 
-5. Click **Send Message**
+5. Add a thumbnail image by clicking on the image on the top right.
+
+6. Click **Send Message**
